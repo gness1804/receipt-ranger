@@ -1076,7 +1076,7 @@ def main_app():
     st.markdown(
         (
             '<div class="gn-footer">'
-            'Receipt Ranger · <span class="version">v0.14.5</span> · '
+            'Receipt Ranger · <span class="version">v0.14.6</span> · '
             "Structured data from receipt images."
             "</div>"
         ),
