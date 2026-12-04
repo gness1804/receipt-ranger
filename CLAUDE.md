@@ -139,7 +139,7 @@ bump2version major   # breaking changes
 
 ### LLM Client Configuration
 
-`baml_src/clients.baml` defines available LLM providers. The receipt function currently uses `CustomGPT5Mini`. To switch providers, edit the `client` field in `baml_src/receipt.baml`.
+`baml_src/clients.baml` defines available LLM providers. The receipt function currently uses `CustomGPT6Luna`. To switch providers, edit the `client` field in `baml_src/receipt.baml`.
 
 ## Rules
 
