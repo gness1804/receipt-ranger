@@ -89,9 +89,9 @@ function ExtractReceiptFromImage(image: image, exclusionCriteria: string, curren
     prompt #"{{ ReceiptExtractionPrompt(image, exclusionCriteria, currentDate) }}"#
 }
 
-// OpenAI version (GPT-5 Mini)
+// OpenAI version (gpt-6-luna)
 function ExtractReceiptFromImageOpenAI(image: image, exclusionCriteria: string, currentDate: string) -> Receipt {
-    client "CustomGPT5Mini"
+    client "CustomGPT6Luna"
     prompt #"{{ ReceiptExtractionPrompt(image, exclusionCriteria, currentDate) }}"#
 }
 
